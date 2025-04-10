@@ -1,0 +1,3 @@
+The first week was primarily familiarizing myself with Unity via building a flappy birds clone.  I spent a good amount of time researching more generalized methods of performing the logic and interactions to transition more of my Godot experience into Unity to get a head start on further working with the engine.  Using C# certainly highlighted all the poor habits I picked up using Python especially the lack of semicolons.
+
+As for game proposal steps I have been intending to create a nature based incremental game as a short side project.  That is more fleshed out in the design doc
