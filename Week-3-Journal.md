@@ -1,0 +1,1 @@
+This week was spent planning out the details of the gameplay creation.  I fleshed out the primary character a bit more and found placeholder sprites to use for the demo.  I also began creating the menu scenes and programming the buttons to transition between scenes and do resource tracking.
